@@ -1,4 +1,4 @@
-{"storymap": {"call_to_action": true, "call_to_action_text": "", "map_as_image": false, "map_type": "osm:standard", "slides": [
+{"storymap": {"call_to_action": true, "call_to_action_text": "", "map_as_image": false, "map_type": "stamen:watercolor", "slides": [
   
   {"date": "", "text": {"headline": "Dogs", "text": "Dogs around the world"}, "media": {"url": "//uploads.knightlab.com/storymapjs/0c388c8a5fc8a820a1058dac154328e4/test/_images/how-do-i-get-my-dog-used-to-other-dogs-and-animals.jpg", "credit": "Dog photographer", "caption": "Dogs around the world with ducks caption"}, "location": {"line": true}, "type": "overview", "background": {"color": "#cfb155", "opacity": 86, "url": "//uploads.knightlab.com/storymapjs/0c388c8a5fc8a820a1058dac154328e4/test/_images/awsmaine_peachesDOG_0325-scaled-e1742240776863-1024x1024.jpg"}}, 
   
